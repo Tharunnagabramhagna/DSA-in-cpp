@@ -40,7 +40,7 @@ public:
         q.push(st); // push source vertex first
         vis[0] = true;
 
-        while (q.size() > 0)
+        while (!q.empty()) // (or) q.size() > 0
         {
             int u = q.front(); // u => source vertex
             q.pop();
